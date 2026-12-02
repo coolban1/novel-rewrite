@@ -1,0 +1,121 @@
+{
+ "schema_version": 1,
+ "framework_version": 3,
+ "rule_policy": {
+  "time_skip_patterns_are": "review_warning_not_blanket_ban",
+  "ending_repeat": "three_consecutive_warning_with_manual_disposition",
+  "minimum_characters_is_not_permission_to_pad": true,
+  "semantic_review_requires_versioned_evidence": true,
+  "stable_nonexplicit_personality_always_available": true
+ },
+ "chapter": {
+  "minimum_body_characters": 2500,
+  "maximum_body_characters": null,
+  "maximum_major_events": 1,
+  "maximum_ambient_events": 1,
+  "typical_max_elapsed_hours": 6,
+  "one_chapter_per_request": true,
+  "third_person_limited": true,
+  "requires_concrete_cost_or_consequence": true,
+  "requires_numeric_story_clock": true
+ },
+ "forbidden_time_skip_patterns": [
+  "几天后",
+  "数日后",
+  "一周后",
+  "一个月后",
+  "一晃",
+  "转眼间",
+  "日子一天天过去"
+ ],
+ "forbidden_legacy_terms": [
+  "陈默",
+  "曹雪",
+  "周玉兰",
+  "末世霸主"
+ ],
+ "forbidden_meta_terms": [
+  "本章安排",
+  "根据设定",
+  "按照大纲",
+  "作为模型",
+  "提示词"
+ ],
+ "forbidden_markdown_line_prefixes": [
+  "#",
+  ">",
+  "- ",
+  "* ",
+  "+ "
+ ],
+ "repetition_watchlist": [
+  "点了点头",
+  "压低声音",
+  "没再说话",
+  "声音很轻",
+  "贴着墙根",
+  "窗外很远的地方",
+  "心里一沉",
+  "呼吸一滞",
+  "指节发白",
+  "喉结滚动",
+  "眯起眼睛"
+ ],
+ "explanation_watchlist": [
+  "意思很清楚",
+  "没有说空泛的",
+  "她没夸他",
+  "他没有因为这点",
+  "那只是很普通的"
+ ],
+ "narrator_conclusion_watchlist": [
+  "这意味着",
+  "显而易见",
+  "毫无疑问",
+  "从这一刻起",
+  "这才是真正的"
+ ],
+ "rhetorical_watchlist": [
+  "仿佛",
+  "似乎",
+  "不由得"
+ ],
+ "forbidden_omniscient_closing_patterns": [
+  "没人知道以后会发生什么",
+  "还没人知道以后会发生什么",
+  "命运的齿轮",
+  "他们并不知道"
+ ],
+ "continuity": {
+  "infection_requires_bite": true,
+  "intimacy_requires_explicit_adult": true,
+  "intimacy_requires_continuing_consent": false,
+  "archive_is_noncanonical": true,
+  "unresolved_rules_block_related_plot": true
+ },
+ "euphemism_watchlist": [
+  "交代了",
+  "那东西",
+  "他的东西",
+  "要害部位",
+  "宝贝儿",
+  "私处",
+  "亲密部位",
+  "那两团",
+  "那两瓣",
+  "那分量",
+  "那里面"
+ ],
+ "adult_content_watchlist": [
+  "抽插",
+  "内射",
+  "龟头",
+  "阴户",
+  "阴蒂",
+  "精液",
+  "口交",
+  "乳交",
+  "阴道内",
+  "射精"
+ ]
+}

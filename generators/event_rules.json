@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "selection": {
+    "base_no_major_event_probability": 0.35,
+    "ambient_event_probability": 0.45,
+    "maximum_major_events": 1,
+    "maximum_ambient_events": 1,
+    "recent_event_cooldown": 12,
+    "legacy_source_weight": 0.30,
+    "causal_card_weight": 1.80,
+    "risk_adjustment": {"low": 0.15, "medium": 0.0, "high": -0.15},
+    "category_weights_by_stage": {
+      "0": {"survivor_friendly": 5, "survivor_danger": 0, "human_situation": 55, "zombie_environment": 0, "choice_signal": 40},
+      "1": {"survivor_friendly": 25, "survivor_danger": 10, "human_situation": 20, "zombie_environment": 35, "choice_signal": 10},
+      "2": {"survivor_friendly": 20, "survivor_danger": 20, "human_situation": 20, "zombie_environment": 25, "choice_signal": 15},
+      "3": {"survivor_friendly": 10, "survivor_danger": 30, "human_situation": 20, "zombie_environment": 25, "choice_signal": 15}
+    }
+  },
+  "locations": ["any", "street", "residential", "shop", "waterside", "bridge", "vehicle", "rooftop", "industrial"],
+  "times": ["any", "day", "night"],
+  "risk_levels": ["low", "medium", "high"]
+}

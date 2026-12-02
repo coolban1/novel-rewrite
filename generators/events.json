@@ -1,0 +1,3499 @@
+{
+ "schema_version": 1,
+ "source_note": "保留旧事件创意，但取消每次外出强制抽2至3条。抽取结果仅为候选素材。",
+ "events": [
+  {
+   "id": 1,
+   "category": "survivor_friendly",
+   "text": "友好的幸存者，给了你一条情报（哪个区还有药店）",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "shop"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 2,
+   "category": "survivor_friendly",
+   "text": "一个老人带着孙子，求你给口水喝",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "waterside"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 3,
+   "category": "survivor_friendly",
+   "text": "一家三口想搭伙，愿意干活换饭",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 4,
+   "category": "survivor_friendly",
+   "text": "车里困着一个女人，车窗故障无法打开，附近有感染者靠近",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential",
+    "vehicle"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 5,
+   "category": "survivor_friendly",
+   "text": "死人堆里爬出来的男人，装死活下来的",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 6,
+   "category": "survivor_friendly",
+   "text": "一个小孩扒着二楼窗户，问你有没有看见他妈妈",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 7,
+   "category": "survivor_friendly",
+   "text": "孕妇坐在一楼的楼道里，虚弱得走不动",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 8,
+   "category": "survivor_friendly",
+   "text": "一个医生/护士打扮的人，说会治伤想加入",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 9,
+   "category": "survivor_friendly",
+   "text": "养狗的人，狗没变异还认主，能警戒",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 10,
+   "category": "survivor_friendly",
+   "text": "有人提着半袋药，想换吃的",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 11,
+   "category": "survivor_friendly",
+   "text": "骑自行车的人喊你，说前面路口全是那东西",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "street",
+    "vehicle"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 12,
+   "category": "survivor_friendly",
+   "text": "屋顶上有人朝你招手，示意楼上安全",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential",
+    "rooftop"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 13,
+   "category": "survivor_friendly",
+   "text": "一个老人说他年轻时是民兵，会打枪",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 14,
+   "category": "survivor_friendly",
+   "text": "两个学生兄妹，求你收留",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 15,
+   "category": "survivor_friendly",
+   "text": "一个男人带着工具箱，说自己修什么都行",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 16,
+   "category": "survivor_friendly",
+   "text": "有人认识你（你给他送过外卖），喊你小陆",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 17,
+   "category": "survivor_friendly",
+   "text": "一个女人给你指了条安全的小路",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 18,
+   "category": "survivor_friendly",
+   "text": "幸存者用旧收音机换你一块饼",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 19,
+   "category": "survivor_friendly",
+   "text": "一个醉汉笑着哭，说自己家没了",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 20,
+   "category": "survivor_friendly",
+   "text": "猫狗还在（未变异），跟人讨食",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 21,
+   "category": "survivor_friendly",
+   "text": "一个老教师收留了几个孩子，缺药",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 22,
+   "category": "survivor_friendly",
+   "text": "有人兜里有一张手绘地图，标了物资点",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 23,
+   "category": "survivor_friendly",
+   "text": "一个货车司机说自己知道郊外有个粮库",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "industrial",
+    "vehicle"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 24,
+   "category": "survivor_friendly",
+   "text": "一家人堆了沙袋守楼，愿意互通有无",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 25,
+   "category": "survivor_friendly",
+   "text": "一个瘦高个说他会接电线，能弄来电",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "industrial"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 26,
+   "category": "survivor_friendly",
+   "text": "一个妇女问你城里还有没有医院",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 27,
+   "category": "survivor_friendly",
+   "text": "有人捡到一把消防斧，想换粮食",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 28,
+   "category": "survivor_friendly",
+   "text": "一个年轻人说你长得像他哥，硬要跟着",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 29,
+   "category": "survivor_friendly",
+   "text": "有人知道水塔上还有存水",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "waterside"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 30,
+   "category": "survivor_friendly",
+   "text": "一群孩子被锁在幼儿园里，老师们守着",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 31,
+   "category": "survivor_danger",
+   "text": "三个男人拦路，要你把背的东西留下",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 2,
+   "locations": [
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 32,
+   "category": "survivor_danger",
+   "text": "巷子里设了绊绳，差点绊倒你",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 33,
+   "category": "survivor_danger",
+   "text": "一袋粮放在路中间，旁边蹲着人（饵）",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 34,
+   "category": "survivor_danger",
+   "text": "两个团伙隔街对质，一伙有枪，一伙拎刀",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 2,
+   "locations": [
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 35,
+   "category": "survivor_danger",
+   "text": "一个疯子边哭边跑，身后跟着一群丧尸",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 36,
+   "category": "survivor_danger",
+   "text": "有人偷偷跟了你两条街",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 37,
+   "category": "survivor_danger",
+   "text": "楼顶有人扔东西砸你，想引丧尸",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 2,
+   "locations": [
+    "residential",
+    "rooftop"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 38,
+   "category": "survivor_danger",
+   "text": "一个男人用刀抵着另一个人的脖子要东西",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 39,
+   "category": "survivor_danger",
+   "text": "地上有新鲜血迹，通向一扇半开的门（埋伏）",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 40,
+   "category": "survivor_danger",
+   "text": "有人自称要买你的命，狮子大开口",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 2,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 41,
+   "category": "survivor_danger",
+   "text": "一名幸存者以求助为由靠近，同伙在暗处等待抢夺物资",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 2,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 42,
+   "category": "survivor_danger",
+   "text": "破屋里有人装丧尸，等你走近再动手",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 2,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 43,
+   "category": "survivor_danger",
+   "text": "一群孩子被当探路的饵，后面有人驱赶（阶段三再启用）",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 3,
+   "locations": [
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 44,
+   "category": "survivor_danger",
+   "text": "一个穿制服的人举枪示警（没开枪）",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 45,
+   "category": "survivor_danger",
+   "text": "醉汉拿着刀乱挥，谁靠近砍谁",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 46,
+   "category": "survivor_danger",
+   "text": "有人往你身上扔带血的衣服（引来丧尸）",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 47,
+   "category": "survivor_danger",
+   "text": "设了翻板/坑，等你踩",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 3,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 48,
+   "category": "survivor_danger",
+   "text": "高楼上有人喊话要过路费",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 3,
+   "locations": [
+    "residential",
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 49,
+   "category": "survivor_danger",
+   "text": "一个满脸血的人冲过来抱住你（被咬的）",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 50,
+   "category": "survivor_danger",
+   "text": "有人在井盖下伸手抓你脚踝",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 2,
+   "locations": [
+    "waterside"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 51,
+   "category": "survivor_danger",
+   "text": "屋顶有人往下泼滚水",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 3,
+   "locations": [
+    "residential",
+    "rooftop",
+    "waterside"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 52,
+   "category": "survivor_danger",
+   "text": "一个瘸子让你扶他，其实是同伙",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 53,
+   "category": "survivor_danger",
+   "text": "有人在食物里下药，等着捡尸体",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 3,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 54,
+   "category": "survivor_danger",
+   "text": "大喇叭对着你喊“别跑，站住”",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 55,
+   "category": "survivor_danger",
+   "text": "一群半大小子堵路，抢了就跑",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 56,
+   "category": "survivor_danger",
+   "text": "有人放火烧楼，逼你出来",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 3,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 57,
+   "category": "survivor_danger",
+   "text": "铁链子横路，绊倒骑车的人",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 2,
+   "locations": [
+    "street",
+    "vehicle"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 58,
+   "category": "survivor_danger",
+   "text": "有人拿你当盾牌往丧尸群里推",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 3,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 59,
+   "category": "survivor_danger",
+   "text": "荒屋里有女人哭声，走近是陷阱",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 3,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 60,
+   "category": "survivor_danger",
+   "text": "有人把死尸挂门口，警告外人别进",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 2,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 61,
+   "category": "survivor_danger",
+   "text": "一群人以“搜身”为名搜刮路人",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 3,
+   "locations": [
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 62,
+   "category": "survivor_danger",
+   "text": "有人自称政府人员，要你交东西登记",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 2,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 63,
+   "category": "survivor_danger",
+   "text": "废车后藏着人，等你弯腰捡东西",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "vehicle"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 64,
+   "category": "survivor_danger",
+   "text": "一个孩子举着刀对着你，手发抖",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 65,
+   "category": "survivor_danger",
+   "text": "有人在井里喊救命，下去就被困",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 3,
+   "locations": [
+    "waterside"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 66,
+   "category": "survivor_danger",
+   "text": "你被从背后用绳子套住脖子",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 3,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 67,
+   "category": "survivor_danger",
+   "text": "有人朝你扔砖头，砸完就跑",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 68,
+   "category": "survivor_danger",
+   "text": "一伙人在拆别人家的门板，见你就威胁",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 2,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 69,
+   "category": "survivor_danger",
+   "text": "有人拿你认识的人当人质，要粮",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 3,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 70,
+   "category": "survivor_danger",
+   "text": "深夜有人摸你放的哨（盯梢/偷听）",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 3,
+   "locations": [
+    "any"
+   ],
+   "time": "night",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 71,
+   "category": "human_situation",
+   "text": "一对年轻夫妻在空屋里做爱（他者旁观）",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 2,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": true,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 72,
+   "category": "human_situation",
+   "text": "老人用一袋米换年轻女人进屋",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 2,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": true,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 73,
+   "category": "human_situation",
+   "text": "女人拿身体换一盒药",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 2,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": true,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 74,
+   "category": "human_situation",
+   "text": "落单女人蹲在门洞里哭，声音压得很低",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 75,
+   "category": "human_situation",
+   "text": "被锁在屋里的女人拍窗求救",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 76,
+   "category": "human_situation",
+   "text": "符合男主审美的女人出现（先过目）",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 77,
+   "category": "human_situation",
+   "text": "女人抱着孩子躲在门洞里，看见有人经过就往后缩（可能是陷阱，也可能真吓坏了）",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 78,
+   "category": "human_situation",
+   "text": "两个女人在门洞里撕打（为吃的/为男人），声音压着",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 79,
+   "category": "human_situation",
+   "text": "女人在翻尸体，手脚发抖，边翻边四处看（她怕，但她要活）",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选",
+   "note": "阶段1后期起用（管控期街上尸体仍少见）"
+  },
+  {
+   "id": 80,
+   "category": "human_situation",
+   "text": "年轻女人被绳子拴在柱子上（更黑的）",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 3,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": true,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 81,
+   "category": "human_situation",
+   "text": "一个女人在给人洗衣服换饭",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 82,
+   "category": "human_situation",
+   "text": "小姑娘饿得靠在门框上，眼睛发直",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": true,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 83,
+   "category": "human_situation",
+   "text": "女人守在丈夫尸体边，谁劝也不走（在废弃屋里）",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 84,
+   "category": "human_situation",
+   "text": "老太太抱着空药盒，站在药店门口",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential",
+    "shop"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 85,
+   "category": "human_situation",
+   "text": "一个女人在楼上晾衣服，看见你愣了一下",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 86,
+   "category": "human_situation",
+   "text": "两个女人共用一个丈夫（搭伙过）",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 3,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 87,
+   "category": "human_situation",
+   "text": "女人用半袋面粉换一个男人护她去城东据点",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 2,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 88,
+   "category": "human_situation",
+   "text": "一群幸存者在屋里围火坐着，少女轻轻唱歌，没人说话（火挡着，烟压着）",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": true,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 89,
+   "category": "human_situation",
+   "text": "女人在井边打水，看见你，水桶掉下去",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "waterside"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 90,
+   "category": "human_situation",
+   "text": "一个孕妇在街边阵痛，没人帮忙",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 2,
+   "locations": [
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 91,
+   "category": "human_situation",
+   "text": "女人在给别人缝补衣裳换粮",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 92,
+   "category": "human_situation",
+   "text": "一对母女守在门口，母亲发烧",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 93,
+   "category": "human_situation",
+   "text": "女人手里攥着一把刀，谁靠近都防",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 94,
+   "category": "human_situation",
+   "text": "一个穿旗袍的女人站在二楼窗口，像从另一个世界来的人",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 95,
+   "category": "human_situation",
+   "text": "女人在屋里教孩子认字，窗外一片废墟",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 96,
+   "category": "human_situation",
+   "text": "女人跪在单元门里，隔着铁门求过路人救她男人",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential",
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 97,
+   "category": "human_situation",
+   "text": "少女被锁在车里，车玻璃全是手印",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 2,
+   "locations": [
+    "vehicle"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": true,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 98,
+   "category": "human_situation",
+   "text": "两个女人合伙开张“肉铺”，卖的是说不清来路的肉馅（阶段三再启用更黑版本）",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 3,
+   "locations": [
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 99,
+   "category": "human_situation",
+   "text": "女人抱着猫坐在门口台阶上，看见你往屋里缩",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 100,
+   "category": "human_situation",
+   "text": "一个精神崩溃的女人被家人锁在屋里，隔着窗户又哭又笑",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 2,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 101,
+   "category": "human_situation",
+   "text": "一个女人疯了，在屋里抱着空婴儿篮哼歌（她孩子早没了）",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 2,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 102,
+   "category": "human_situation",
+   "text": "一个年轻女人自愿跟了一个有粮的男人，旁人议论",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 3,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": true,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 103,
+   "category": "human_situation",
+   "text": "女人在垃圾堆里翻出一个布娃娃，抱着哭",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 104,
+   "category": "human_situation",
+   "text": "两姐妹互相护着，姐姐握刀",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 105,
+   "category": "human_situation",
+   "text": "女人给你塞了张纸条，写着“晚上别出门”",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 106,
+   "category": "human_situation",
+   "text": "一个女人拿着你的照片，问见过这个人吗",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 107,
+   "category": "human_situation",
+   "text": "少女被一群人堵在巷子角落里起哄，她蹲着不敢动",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 3,
+   "locations": [
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": true,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 108,
+   "category": "human_situation",
+   "text": "女人在河滩上洗衣服，身后站着放哨的男人",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "waterside"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 109,
+   "category": "human_situation",
+   "text": "一个寡妇在门口挂白布，没人来吊唁",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 110,
+   "category": "human_situation",
+   "text": "女人从二楼窗户探出头，压低声音问“同志，你有吃的吗”",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 111,
+   "category": "zombie_environment",
+   "text": "大群丧尸在十字路口游荡（近处声音）",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 2,
+   "locations": [
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 112,
+   "category": "zombie_environment",
+   "text": "丧尸拖着什么走，身后一道血痕",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 113,
+   "category": "zombie_environment",
+   "text": "丧尸堵住巷口（绕/清）",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 114,
+   "category": "zombie_environment",
+   "text": "中速丧尸突然从楼里冲出来追你",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 115,
+   "category": "zombie_environment",
+   "text": "高处看见一群丧尸围啃一具尸体",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 2,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 116,
+   "category": "zombie_environment",
+   "text": "空屋里有半袋米，但门开着（可能有主）",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 117,
+   "category": "zombie_environment",
+   "text": "路被翻倒的货车堵死",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "street",
+    "vehicle"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 118,
+   "category": "zombie_environment",
+   "text": "整条街死寂，尸体横七竖八",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 2,
+   "locations": [
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 119,
+   "category": "zombie_environment",
+   "text": "一栋楼在烧，火光照红半边天",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 120,
+   "category": "zombie_environment",
+   "text": "井盖被掀开，下水道传来响动",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "waterside"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 121,
+   "category": "zombie_environment",
+   "text": "丧尸卡在窗户里，只露出半截身子",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 122,
+   "category": "zombie_environment",
+   "text": "一群丧尸在追一辆自行车，骑车的拼命蹬",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 2,
+   "locations": [
+    "vehicle"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 123,
+   "category": "zombie_environment",
+   "text": "丧尸在啃铁门，发出刺耳的刮擦声",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 124,
+   "category": "zombie_environment",
+   "text": "一个丧尸站在楼顶边缘，像随时会掉下来",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential",
+    "rooftop"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 125,
+   "category": "zombie_environment",
+   "text": "天桥被丧尸占满，堵得严严实实",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 2,
+   "locations": [
+    "bridge",
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 126,
+   "category": "zombie_environment",
+   "text": "公交车横在路中间，车里全是丧尸，拍着车窗",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 2,
+   "locations": [
+    "residential",
+    "street",
+    "vehicle"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 127,
+   "category": "zombie_environment",
+   "text": "丧尸趴在井边，一动不动对着水面",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "waterside"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 128,
+   "category": "zombie_environment",
+   "text": "河边漂着尸体，水流把它们带走",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "waterside"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 129,
+   "category": "zombie_environment",
+   "text": "丧尸群在撞一扇门，门后有人（救/不救）",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 2,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 130,
+   "category": "zombie_environment",
+   "text": "一个丧尸跪在门口，像是摔倒后再没站起来",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 131,
+   "category": "zombie_environment",
+   "text": "整栋楼都是丧尸的脚步声（楼上有大群）",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 2,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 132,
+   "category": "zombie_environment",
+   "text": "丧尸在追一个小孩，小孩跑进死胡同",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 133,
+   "category": "zombie_environment",
+   "text": "废弃加油站漏了一地油，味道冲鼻子",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "shop"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 134,
+   "category": "zombie_environment",
+   "text": "一个丧尸穿得很整齐，像刚下班",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 135,
+   "category": "zombie_environment",
+   "text": "丧尸围着一辆车，车里的人不敢出来",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 1,
+   "locations": [
+    "vehicle"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 136,
+   "category": "zombie_environment",
+   "text": "丧尸在楼道里挨着门撞，像被声音引着一间间走",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 137,
+   "category": "zombie_environment",
+   "text": "街角有一个丧尸背对着你，没发现你",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 138,
+   "category": "zombie_environment",
+   "text": "一个丧尸在啃电线杆（牙都崩了）",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "industrial"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 139,
+   "category": "zombie_environment",
+   "text": "丧尸群在漫无目的地往北走",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 2,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 140,
+   "category": "zombie_environment",
+   "text": "两个丧尸叠在一起，像是变的时候正抱着，分不开了",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 141,
+   "category": "zombie_environment",
+   "text": "丧尸在夜里发出拖长的低吼（慢速但瘆人）",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "night",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 142,
+   "category": "zombie_environment",
+   "text": "一辆烧焦的车里，卡着两具尸体",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "vehicle"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 143,
+   "category": "zombie_environment",
+   "text": "路中间放着一具孩子的尸体，没人收",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 144,
+   "category": "zombie_environment",
+   "text": "一群乌鸦在啄尸体，飞起来又落下",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 145,
+   "category": "zombie_environment",
+   "text": "丧尸在啃一只死狗",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 146,
+   "category": "zombie_environment",
+   "text": "一个丧尸手里攥着一串钥匙",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 147,
+   "category": "zombie_environment",
+   "text": "丧尸群在过桥，桥在晃",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 2,
+   "locations": [
+    "bridge"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 148,
+   "category": "zombie_environment",
+   "text": "商场里传来丧尸的脚步声，玻璃门碎了一半",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential",
+    "shop"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 149,
+   "category": "zombie_environment",
+   "text": "一个丧尸挂在天桥栏杆上，半个身子垂在外面",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "bridge",
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 150,
+   "category": "zombie_environment",
+   "text": "丧尸在加油站附近游荡，地上全是油（别开枪别点火）",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 1,
+   "locations": [
+    "shop"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 151,
+   "category": "zombie_environment",
+   "text": "一具尸体被挂在高处，风一吹直晃（警告？）",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 2,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 152,
+   "category": "zombie_environment",
+   "text": "丧尸在啃一扇铁门，门后有人压着",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 153,
+   "category": "zombie_environment",
+   "text": "大群丧尸在河边晃，密密麻麻，有的趴在水边一动不动",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 2,
+   "locations": [
+    "waterside"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 154,
+   "category": "zombie_environment",
+   "text": "一个丧尸卡在下水道口，只露一只手",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "waterside"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 155,
+   "category": "zombie_environment",
+   "text": "整条街的路灯全亮着（还有电？危险还是希望）",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 156,
+   "category": "zombie_environment",
+   "text": "丧尸在楼道里来回晃",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 157,
+   "category": "zombie_environment",
+   "text": "一个丧尸穿着一身喜服，在街上走",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 158,
+   "category": "zombie_environment",
+   "text": "丧尸群在撞一堵快塌的墙，砖头一块块掉",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 2,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 159,
+   "category": "zombie_environment",
+   "text": "河边有艘弃船，船上有动静",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 1,
+   "locations": [
+    "waterside"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 160,
+   "category": "zombie_environment",
+   "text": "远处有丧尸在啃铁皮桶，声音很响",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 161,
+   "category": "choice_signal",
+   "text": "有人被丧尸围住，在喊救命（救/不救）",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 2,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 162,
+   "category": "choice_signal",
+   "text": "空车里插着钥匙，油箱还有油",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "vehicle"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 163,
+   "category": "choice_signal",
+   "text": "店铺后门没锁，里面可能有货",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential",
+    "shop"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 164,
+   "category": "choice_signal",
+   "text": "天上有直升机飞过，很低（官方影子？）",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 165,
+   "category": "choice_signal",
+   "text": "远处枪声密集，像在火并",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 2,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 166,
+   "category": "choice_signal",
+   "text": "地面全是血，刚发生过屠杀",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 2,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 167,
+   "category": "choice_signal",
+   "text": "一个小孩在巷子里走，喊妈妈（他可能刚失去大人，也可能引你过去——陷阱）",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 168,
+   "category": "choice_signal",
+   "text": "广播大喇叭在响，声源就在附近（电台/宣传车）",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "vehicle"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 169,
+   "category": "choice_signal",
+   "text": "一栋楼被熏黑，空气里全是烧焦味",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 170,
+   "category": "choice_signal",
+   "text": "有人从楼上扔下来一张纸条：三楼有药",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 171,
+   "category": "choice_signal",
+   "text": "一个摊位摆着东西，摊主不见人影（自助？陷阱？）",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "shop"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 172,
+   "category": "choice_signal",
+   "text": "一辆警车横在路上，车门开着，钥匙还在",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential",
+    "street",
+    "vehicle"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 173,
+   "category": "choice_signal",
+   "text": "一个男人跪在路边，说他妻子快生了",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 174,
+   "category": "choice_signal",
+   "text": "有人敲着铁盆，边走边喊“出来拿米”（引丧尸？真的？）",
+   "scale": "major",
+   "severity": "high",
+   "min_stage": 2,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 175,
+   "category": "choice_signal",
+   "text": "一栋楼门口堆着沙袋，上面有人喊你绕路",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential",
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 176,
+   "category": "choice_signal",
+   "text": "河堤边的楼里晾着一排床单，像有人住（晾在二楼阳台）",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "bridge",
+    "residential",
+    "waterside"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 177,
+   "category": "choice_signal",
+   "text": "一个变压器在冒火花，滋滋响",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "industrial"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 178,
+   "category": "choice_signal",
+   "text": "有人在墙上写大字：“往东，有活路”",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 179,
+   "category": "choice_signal",
+   "text": "一具尸体手里攥着一张全家福",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 180,
+   "category": "choice_signal",
+   "text": "一辆婴儿车停在路中间，里面有哭声",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "street",
+    "vehicle"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 181,
+   "category": "choice_signal",
+   "text": "有人从楼顶扔下食物包，写着“谢你上次的药”",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential",
+    "rooftop"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 182,
+   "category": "choice_signal",
+   "text": "一个老人在自家门前扫落叶，门里堆着沙袋（他还活在昨天）",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 183,
+   "category": "choice_signal",
+   "text": "废弃店铺里传来收音机声（有电？有人？）",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "shop"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 184,
+   "category": "choice_signal",
+   "text": "有人在天台晒太阳能板，招呼你上去坐坐",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "rooftop"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 185,
+   "category": "choice_signal",
+   "text": "地上有一串脚印通向地窖，地窖口半开",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 186,
+   "category": "choice_signal",
+   "text": "一个男人推着三轮车在巷子里收东西，见人就躲（他也怕）",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "street",
+    "vehicle"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 187,
+   "category": "choice_signal",
+   "text": "有人在河里捞东西，捞上来一箱罐头",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "waterside"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 188,
+   "category": "choice_signal",
+   "text": "电线杆上贴着手写告示：“缺医，拿粮换”",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "industrial"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 189,
+   "category": "choice_signal",
+   "text": "一扇窗户里有人弹琴，很轻",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 190,
+   "category": "choice_signal",
+   "text": "有人从门缝里递出一杯热水，又关上门",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential",
+    "waterside"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 191,
+   "category": "choice_signal",
+   "text": "街角有人卖“平安符”，收粮不收钱",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "street"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 192,
+   "category": "choice_signal",
+   "text": "一个男人在给自己挖坟，说不想变成他们说的那种东西",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 193,
+   "category": "choice_signal",
+   "text": "有人在天台种菜，跟你聊了聊天气",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "rooftop"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 194,
+   "category": "choice_signal",
+   "text": "一辆救护车停在路边，车门虚掩",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "residential",
+    "street",
+    "vehicle"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 195,
+   "category": "choice_signal",
+   "text": "有人用木炭在墙上画箭头，指向城北",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 196,
+   "category": "choice_signal",
+   "text": "一个老人在院子里给一群孩子讲故事，墙头上有人放哨",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 197,
+   "category": "choice_signal",
+   "text": "有人躲在一楼屋里做饭，铁皮挡着窗户，火光从缝里漏出来",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 198,
+   "category": "choice_signal",
+   "text": "一扇窗里有人朝你扔了一包烟，喊“兄弟，保重”",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 199,
+   "category": "choice_signal",
+   "text": "有人把门堵死，门上写着“里面没人，别敲”",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 200,
+   "category": "choice_signal",
+   "text": "远处传来孩子的哭声，越来越近",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 1,
+   "locations": [
+    "any"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "旧事件池迁移，使用前必须通过阶段与因果筛选"
+  },
+  {
+   "id": 201,
+   "category": "human_situation",
+   "text": "药店员工刚贴出退烧药和口罩限购通知，队伍里有人追问是不是出了传染病",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 0,
+   "max_stage": 0,
+   "locations": [
+    "shop"
+   ],
+   "time": "day",
+   "prerequisites": [
+    "药店仍正常营业"
+   ],
+   "possible_consequences": [
+    "获得限购信息",
+    "决定排队、换店或放弃"
+   ],
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "重写版阶段0因果事件"
+  },
+  {
+   "id": 202,
+   "category": "human_situation",
+   "text": "学校临时调整放学时间，家长群里对原因说法不一，有人来不及接孩子",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 0,
+   "max_stage": 0,
+   "locations": [
+    "street",
+    "residential"
+   ],
+   "time": "day",
+   "prerequisites": [
+    "学校仍在运作",
+    "场景人物与接送事务存在因果联系"
+   ],
+   "possible_consequences": [
+    "改变人物原定路线",
+    "暴露家庭分工矛盾"
+   ],
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "重写版阶段0因果事件"
+  },
+  {
+   "id": 203,
+   "category": "choice_signal",
+   "text": "熟悉的配送站点突然少了一半骑手，负责人只说临时调班，不肯解释去向",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 0,
+   "max_stage": 0,
+   "locations": [
+    "street",
+    "shop"
+   ],
+   "time": "day",
+   "prerequisites": [
+    "视角人物熟悉该站点平常人数"
+   ],
+   "possible_consequences": [
+    "形成未经证实的工作异常",
+    "改变接单密度"
+   ],
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "重写版阶段0因果事件"
+  },
+  {
+   "id": 204,
+   "category": "human_situation",
+   "text": "超市一批日用品到货推迟，店员临时改限购牌，顾客开始争论要不要多买",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 0,
+   "max_stage": 0,
+   "locations": [
+    "shop"
+   ],
+   "time": "day",
+   "prerequisites": [
+    "商店仍正常结账",
+    "人物确有采购目标"
+   ],
+   "possible_consequences": [
+    "调整采购清单",
+    "付出排队时间或放弃某项物资"
+   ],
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "重写版阶段0因果事件"
+  },
+  {
+   "id": 205,
+   "category": "choice_signal",
+   "text": "骑手声称另一个站点因发热停摆，但他的信息只来自转发截图，无法指出当事人",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 0,
+   "max_stage": 0,
+   "locations": [
+    "street",
+    "shop"
+   ],
+   "time": "any",
+   "prerequisites": [
+    "人物能区分亲历和转述"
+   ],
+   "possible_consequences": [
+    "保留为传闻",
+    "通过其他渠道交叉核实"
+   ],
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "重写版阶段0因果事件"
+  },
+  {
+   "id": 206,
+   "category": "human_situation",
+   "text": "道路临时施工，平台地图没有更新，现场车辆只能依次掉头",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 0,
+   "max_stage": 0,
+   "locations": [
+    "street"
+   ],
+   "time": "day",
+   "prerequisites": [
+    "存在明确施工车辆或围挡"
+   ],
+   "possible_consequences": [
+    "延误",
+    "验证路线知识也可能过期"
+   ],
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "重写版阶段0因果事件"
+  },
+  {
+   "id": 207,
+   "category": "human_situation",
+   "text": "客户因家人发热要求把物品留在门外，双方需要协商不接触的交付方式",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 0,
+   "max_stage": 0,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "prerequisites": [
+    "人物有合理交付事务",
+    "楼栋未正式失控"
+   ],
+   "possible_consequences": [
+    "留下边界或信任变化",
+    "发热继续保持未证实"
+   ],
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "重写版阶段0因果事件"
+  },
+  {
+   "id": 208,
+   "category": "human_situation",
+   "text": "社区人员开始登记住户和体温，一名住户拒绝提供信息并要求书面依据",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 0,
+   "max_stage": 0,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "prerequisites": [
+    "社区组织仍正常工作"
+   ],
+   "possible_consequences": [
+    "延误出入",
+    "暴露住户对官方措施的不同态度"
+   ],
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "重写版阶段0因果事件"
+  },
+  {
+   "id": 209,
+   "category": "choice_signal",
+   "text": "一辆白色保障车停在社区门口，工作人员穿防护服搬运普通消杀用品，围观者却给出多种猜测",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 0,
+   "max_stage": 0,
+   "locations": [
+    "residential",
+    "street"
+   ],
+   "time": "any",
+   "prerequisites": [
+    "现场动作可以被视角人物观察"
+   ],
+   "possible_consequences": [
+    "形成可观察事实与不同解释"
+   ],
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "重写版阶段0因果事件"
+  },
+  {
+   "id": 210,
+   "category": "human_situation",
+   "text": "发热门诊外的队伍占用辅路，车辆和行人被迫绕行，但医院仍在正常接诊",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 0,
+   "max_stage": 0,
+   "locations": [
+    "street"
+   ],
+   "time": "day",
+   "prerequisites": [
+    "路线接近医院",
+    "不得让陆衡无故进入医院内部"
+   ],
+   "possible_consequences": [
+    "路线改变",
+    "看到医疗挤兑但不能确认病因"
+   ],
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "重写版阶段0因果事件"
+  },
+  {
+   "id": 211,
+   "category": "choice_signal",
+   "text": "一支抢购队伍因补货车到达很快散开，说明恐慌和真实短缺并不完全相同",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 0,
+   "max_stage": 0,
+   "locations": [
+    "shop",
+    "street"
+   ],
+   "time": "day",
+   "prerequisites": [
+    "补货过程可见"
+   ],
+   "possible_consequences": [
+    "修正人物对短缺程度的判断"
+   ],
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "重写版阶段0因果事件"
+  },
+  {
+   "id": 212,
+   "category": "choice_signal",
+   "text": "社区群撤回一条未经核实的通知，住户截到的版本彼此不一致",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 0,
+   "max_stage": 0,
+   "locations": [
+    "residential",
+    "any"
+   ],
+   "time": "any",
+   "prerequisites": [
+    "人物在群内或由可信联系人转述"
+   ],
+   "possible_consequences": [
+    "降低消息可信度",
+    "促使人物找第二来源"
+   ],
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "重写版阶段0因果事件"
+  },
+  {
+   "id": 213,
+   "category": "human_situation",
+   "text": "额温枪在高温室外连续测出不同结果，工作人员要求住户进阴凉处复测",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 0,
+   "max_stage": 0,
+   "locations": [
+    "residential",
+    "street"
+   ],
+   "time": "day",
+   "prerequisites": [
+    "天气炎热",
+    "社区正在登记体温"
+   ],
+   "possible_consequences": [
+    "制造短暂误会",
+    "强调测量误差而非感染实锤"
+   ],
+   "requires_character_generation": true,
+   "requires_adult_if_intimacy": false,
+   "source": "重写版阶段0因果事件"
+  },
+  {
+   "id": 214,
+   "category": "human_situation",
+   "text": "住宅电梯因控制柜过热临时停运，维修人员预计短时间内恢复",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 0,
+   "max_stage": 0,
+   "locations": [
+    "residential"
+   ],
+   "time": "day",
+   "prerequisites": [
+    "夏季高温",
+    "楼栋仍有维修人员"
+   ],
+   "possible_consequences": [
+    "增加体力消耗",
+    "改变搬运能力"
+   ],
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "重写版阶段0因果事件"
+  },
+  {
+   "id": 215,
+   "category": "human_situation",
+   "text": "五金店因员工临时请假提前关门，人物需要决定改天再买还是绕路去另一家",
+   "scale": "major",
+   "severity": "low",
+   "min_stage": 0,
+   "max_stage": 0,
+   "locations": [
+    "shop",
+    "street"
+   ],
+   "time": "day",
+   "prerequisites": [
+    "人物确有维修或采购目标"
+   ],
+   "possible_consequences": [
+    "留下未完成家务",
+    "付出额外路程或时间"
+   ],
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "重写版阶段0因果事件"
+  },
+  {
+   "id": 216,
+   "category": "human_situation",
+   "text": "有人提着半袋粮，在楼里追求一个落单女人，被拒后还在楼道转悠",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "2026-08-12 新增，配套男性竞争规则"
+  },
+  {
+   "id": 217,
+   "category": "human_situation",
+   "text": "听说楼上有人拿两包烟换了一个女人陪他过夜",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": true,
+   "source": "2026-08-12 新增，配套男性竞争规则"
+  },
+  {
+   "id": 218,
+   "category": "human_situation",
+   "text": "撞见一对男女在楼道杂物间里亲热，看见你赶紧分开",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 1,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": true,
+   "source": "2026-08-12 新增，配套男性竞争规则"
+  },
+  {
+   "id": 219,
+   "category": "human_situation",
+   "text": "一个男人替楼里的女人赶走了骚扰者，当晚那女人进了他的屋",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 2,
+   "locations": [
+    "residential"
+   ],
+   "time": "night",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": true,
+   "source": "2026-08-12 新增，阶段2得手形式-保护费式"
+  },
+  {
+   "id": 220,
+   "category": "survivor_danger",
+   "text": "有人扣下邻居的孩子，逼孩子的妈拿粮来换",
+   "scale": "major",
+   "severity": "medium",
+   "min_stage": 2,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": false,
+   "source": "2026-08-12 新增，阶段2得手形式-孩子质押"
+  },
+  {
+   "id": 221,
+   "category": "human_situation",
+   "text": "听说楼下有人赌粮赌输了，拿媳妇抵了债",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 2,
+   "locations": [
+    "residential"
+   ],
+   "time": "any",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": true,
+   "source": "2026-08-12 新增，阶段2得手形式-赌债抵女人"
+  },
+  {
+   "id": 222,
+   "category": "human_situation",
+   "text": "一个攥着退烧药的男人，在楼里挑女人过夜",
+   "scale": "ambient",
+   "severity": "low",
+   "min_stage": 2,
+   "locations": [
+    "residential"
+   ],
+   "time": "night",
+   "requires_character_generation": false,
+   "requires_adult_if_intimacy": true,
+   "source": "2026-08-12 新增，阶段2得手形式-药品控制"
+  }
+ ]
+}

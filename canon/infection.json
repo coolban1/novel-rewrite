@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "scope": "本文件约束正文中的个体感染；首轮灾变源头继续保持模糊。",
+  "secondary_transmission": {
+    "only_route": "感染者咬破活人皮肤",
+    "scratches": "不传播",
+    "blood_splash": "不传播",
+    "saliva_on_intact_skin": "不传播",
+    "narrative_probability_after_skin_breaking_bite": "视为必然感染；任何例外必须由作者确认"
+  },
+  "course_after_bite": {
+    "incubation_range": "通常2至18小时，伤口接近头颈或失血严重时可能更快",
+    "early_signs": [
+      "咬伤处持续疼痛和异常发热",
+      "全身发热",
+      "畏寒或出汗",
+      "注意力下降"
+    ],
+    "late_signs": [
+      "意识混乱",
+      "攻击性或挣扎加剧",
+      "循环衰竭",
+      "死亡"
+    ],
+    "reanimation_after_death": "通常1至10分钟",
+    "fever_alone_is_proof": false,
+    "concealed_bite_rule": "人物可能隐瞒伤口，但正文必须保存谁看见过伤口、谁只知道发热"
+  },
+  "death_rules": {
+    "uninfected_dead_reanimate": false,
+    "infected_dead_reanimate": true,
+    "prevention": "死亡前后严重破坏脑部可阻止活动",
+    "decapitation_without_brain_damage": "头部仍可能短暂活动",
+    "typical_reanimation_sequence": [
+      "体表发烫，皮肤微微发红",
+      "全身开始抽搐",
+      "眼球翻白",
+      "恢复活动"
+    ],
+    "sequence_scope": "大多数感染者尸变复动前会依次表现这些征兆；视角人物仅描写当下能感知的部分，单独发热或发红仍不构成感染实锤。"
+  },
+  "early_public_confusion": {
+    "reason": "最初病例记录集中在高热、谵妄和急性衰竭，咬伤史被隐瞒、遗漏或当成抓咬冲突结果；公开信息因此被按流感或不明肺炎处理。",
+    "current_fever_reports": "第001至005章出现的发热均未证实与咬伤有关，也不能作为尸变前兆直接使用。"
+  },
+  "zombie_operation": {
+    "primary_speed": "多数为中速，通常接近正常人快走；受伤或肢体状况差时仍可能走得慢",
+    "senses": [
+      "近距离视觉可用但辨识差",
+      "对突发和持续噪声敏感",
+      "近距离能被活人气味和血腥味吸引"
+    ],
+    "night": "不是获得强化；夜间环境更安静、活人视线更差，因此听觉和嗅觉威胁相对上升",
+    "obstacles": "不会开复杂锁具，可能持续推挤、拍打或沿现成开口进入",
+    "running_ratio": 0.2,
+    "running_speed": "能跑者以普通人奔跑的速度活动，持续奔跑的耐力略强于普通人"
+  }
+}

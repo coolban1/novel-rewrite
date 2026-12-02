@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "principle": "阶段描述给出默认可用程度，具体街区可以更早失效，但必须有现场原因并写入地点状态。",
+  "by_stage": {
+    "0": {"power": "正常，允许普通故障", "water": "正常", "gas": "正常", "mobile_network": "正常但流言删除和局部拥塞增加", "delivery_platform": "正常运行，地图与风险标注可能滞后", "police_and_community": "正常运作并加强登记、消杀和信息控制"},
+    "1": {"power": "多数区域正常，局部停电", "water": "多数区域正常", "gas": "多数区域正常", "mobile_network": "拥塞明显，基站仍工作", "delivery_platform": "局部停摆或停止派单", "police_and_community": "仍有组织但覆盖不均"},
+    "2": {"power": "区域性中断成为常态", "water": "高层供水不稳定", "gas": "大范围停供风险上升", "mobile_network": "间歇可用", "delivery_platform": "停止常规服务", "police_and_community": "只在少数节点存在"},
+    "3": {"power": "仅少数自备电源点可用", "water": "依赖储水、低层余压或人工取水", "gas": "基本不可依赖", "mobile_network": "大多不可用", "delivery_platform": "不可用", "police_and_community": "不再构成全城秩序"}
+  }
+}
